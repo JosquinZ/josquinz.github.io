@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Wade VR | Demo available on the Meta Quest Store</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body, html {
@@ -36,12 +39,19 @@
             background: rgba(0, 0, 0, 0.2); 
         }
 
-        .logo {
-            max-width: 400px;
-            width: 80vw;
-            height: auto;
-            margin-bottom: 20px;
-            filter: drop-shadow(0 5px 15px rgba(0,0,0,0.5));
+        .title {
+            font-family: 'Arvo', serif;
+            font-weight: 700;
+            font-size: clamp(5rem, 22vw, 8rem);
+            line-height: 1.1;
+            margin-bottom: 10px;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        }
+
+        .subtitle {
+            font-family: 'Arvo', serif;
+            font-size: 1.25rem;
+            text-shadow: 0 2px 8px rgba(0,0,0,0.5);
         }
 
         .links {
@@ -143,8 +153,8 @@
     </video>
 
     <div class="container">
-        <img src="title.png" alt="WADE" class="logo">
-        <p>A Fly Fishing VR Experience.</p>
+        <h1 class="title">Wade</h1>
+        <p class="subtitle">A Fly Fishing VR Experience.</p>
 
         <div class="links">
             <a href="https://store.steampowered.com/app/3886430/Wade/" class="btn cta">Wishlist on Steam</a>
