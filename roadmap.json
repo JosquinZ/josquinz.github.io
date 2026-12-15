@@ -1,0 +1,196 @@
+{
+  "revision": 1,
+  "title": "Wade Roadmap",
+  "updated": "December 2026",
+  "items": [
+    {
+      "title": "Advanced Casting Mechanics",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "Implement realistic casting physics with both hands including roll casts, stripping, and improved line tension mechanics for a more authentic fly fishing experience."
+    },
+    {
+      "title": "Enhanced Water Physics",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Improved water rendering and physics simulation for more realistic ripples, currents, and underwater visibility."
+    },
+    {
+      "title": "Salmon River Environment",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "locations early-access",
+      "description": "A couple of fishing spots from a Canadian salmon river. Will feature salmon and trouts."
+    },
+    {
+      "title": "Trout & Salmon",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "Two species at launch, trout and Atlantic salmon, each with their own behaviors, preferred habitats and flies."
+    },
+    {
+      "title": "Five Maps",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "locations early-access",
+      "description": "Five maps to fish at launch, each with its own spots and fish."
+    },
+    {
+      "title": "The Cabin Hub",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "Your home base: a cabin on a high bank over a river pool. A wall map inside lets you travel between rivers."
+    },
+    {
+      "title": "Progression",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "Catch fish to unlock new flies and new rivers. Rewards arrive as a parcel on the cabin table, and a notice board shows your next goals."
+    },
+    {
+      "title": "Catch Book & Statistics",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "A reworked catch book that keeps a record of every fish you land, plus your fishing statistics."
+    },
+    {
+      "title": "Challenges",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "A challenges map to sharpen your casting: target rings, moving rings, casting in the wind and distance casting."
+    },
+    {
+      "title": "Landing & Grabbing Rework",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Bringing a fish in at the end of the fight feels natural: it comes to your hand, you unhook it and release it back into the water."
+    },
+    {
+      "title": "Fish Take Animations",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Fish rise to your dry fly in different ways: a gentle sip, a head-and-tail roll or a fast slash. Stay focused to see them."
+    },
+    {
+      "title": "Movement Polish",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Improved walking and snap turn, with in-world feedback instead of on-screen UI."
+    },
+    {
+      "title": "Optimisation & Sound",
+      "status": "completed",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "A big performance pass for Quest and a full sound effects pass."
+    },
+    {
+      "title": "Ten Flies",
+      "status": "in-progress",
+      "timeline": "Before Early Access",
+      "category": "features early-access",
+      "description": "A launch set of ten trout and salmon flies, each modelled by hand."
+    },
+    {
+      "title": "Visual Effects Pass",
+      "status": "in-progress",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Better water effects, starting with the splashes a fish makes when it jumps or is released."
+    },
+    {
+      "title": "Tutorial System",
+      "status": "in-progress",
+      "timeline": "Before Early Access",
+      "category": "improvements early-access",
+      "description": "Interactive tutorials teaching basic and advanced fly fishing techniques for newcomers and experienced anglers alike."
+    },
+    {
+      "title": "Improved Hands",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "improvements during-ea",
+      "description": "Better hand poses and visuals."
+    },
+    {
+      "title": "Player Avatar",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "features during-ea",
+      "description": "See your own body while you fish."
+    },
+    {
+      "title": "More Flies",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "features during-ea",
+      "description": "New flies added to the box beyond the launch set."
+    },
+    {
+      "title": "A New Rod",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "features during-ea",
+      "description": "A second rod with its own feel and casting."
+    },
+    {
+      "title": "Graphics & Visuals",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "improvements during-ea",
+      "description": "A general pass to improve how the rivers, fish and lighting look."
+    },
+    {
+      "title": "More Detail on PC",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "improvements during-ea",
+      "description": "A higher-detail version of the game for PC, going beyond what the Quest can run."
+    },
+    {
+      "title": "Pike",
+      "status": "planned",
+      "timeline": "During Early Access",
+      "category": "features during-ea",
+      "description": "A third species, with its own aggressive takes and fights."
+    },
+    {
+      "title": "Multiplayer Support",
+      "status": "planned",
+      "timeline": "Later",
+      "category": "community post-ea",
+      "description": "Fish together with friends in shared environments, compete in fishing tournaments, or just relax by the water together."
+    },
+    {
+      "title": "Fly Tying Workshop",
+      "status": "planned",
+      "timeline": "Later",
+      "category": "features post-ea",
+      "description": "Create your own custom flies with an interactive fly tying mini-game, combining different materials and patterns."
+    },
+    {
+      "title": "Spey rod",
+      "status": "planned",
+      "timeline": "Later",
+      "category": "features post-ea",
+      "description": "It should be possible, I did some early tests. A spey rod would allow for longer casts and different casting techniques, especially useful in larger rivers."
+    },
+    {
+      "title": "Leaderboards",
+      "status": "planned",
+      "timeline": "Later",
+      "category": "community post-ea",
+      "description": "Compare your challenge scores and best catches with other anglers on the Challenges map, on both Quest and Steam."
+    }
+  ]
+}
