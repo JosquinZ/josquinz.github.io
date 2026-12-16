@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Wade VR | Demo available on the Meta Quest Store</title>
+    <title>Wade: Fly Fishing | VR fly fishing on Meta Quest and Steam, Early Access December 21</title>
+    <meta name="description" content="Wade: Fly Fishing is a VR fly fishing game on Meta Quest and Steam. Early Access on December 21, 2026.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@400;700&display=swap" rel="stylesheet">
@@ -93,11 +94,14 @@
 
         .corner-banner {
             position: fixed;
-            top: 40px;
-            right: -65px;
+            /* fixed width + centred text: the band always crosses the whole corner, whatever the text length */
+            top: 38px;
+            right: -70px;
+            width: 250px;
+            text-align: center;
             background: linear-gradient(135deg, #ff4b2b, #ff416c);
             color: white;
-            padding: 25px 65px;
+            padding: 16px 0;
             transform: rotate(45deg);
             font-weight: bold;
             text-transform: uppercase;
@@ -130,9 +134,10 @@
 
             .corner-banner {
                 font-size: 10px;
-                padding: 20px 55px;
-                top: 28px;
-                right: -70px;
+                width: 200px;
+                padding: 12px 0;
+                top: 26px;
+                right: -58px;
             }
 
             p {
@@ -143,7 +148,7 @@
 </head>
 <body>
 
-    <div class="corner-banner">Demo Available!</div>
+    <div class="corner-banner" id="banner">Out Dec 21</div>
 
     <video autoplay muted loop playsinline id="bg-video">
         <source src="Background.mp4" type="video/mp4">
@@ -152,16 +157,26 @@
     <div class="container">
         <h1 class="title">Wade</h1>
         <p class="subtitle">A Fly Fishing VR Experience.</p>
+        <p class="subtitle" id="release">Early Access on December 21, on Meta Quest and Steam</p>
 
         <div class="links">
-            <a href="https://store.steampowered.com/app/3886430/Wade/" class="btn cta">Wishlist on Steam</a>
-            <a href="https://www.meta.com/experiences/wade-demo/25722531030674265/" class="btn cta">Meta Quest Demo</a>
+            <a href="https://store.steampowered.com/app/3886430/Wade_Fly_Fishing/" class="btn cta">Get it on Steam</a>
+            <a href="https://www.meta.com/experiences/wade/9825810917461908/" class="btn cta">Get it on Meta Quest</a>
+            <a href="https://www.meta.com/experiences/wade-demo/25722531030674265/" class="btn">Free Demo</a>
             <a href="roadmap.html" class="btn">Roadmap</a>
             <a href="https://www.tiktok.com/@playwade" class="btn">TikTok</a>
             <a href="https://discord.gg/J3VauvScku" class="btn">Discord</a>
             <a href="Wade_PressKit.zip" class="btn" download>Press Kit</a>
         </div>
     </div>
+
+    <script>
+        // Switches the launch texts by itself at release: Dec 21, 2026, 10:00 AM PT (18:00 UTC)
+        if (Date.now() >= Date.UTC(2026, 11, 21, 18, 0)) {
+            document.getElementById('banner').textContent = 'Out Now!';
+            document.getElementById('release').textContent = 'Out now in Early Access on Meta Quest and Steam';
+        }
+    </script>
 
 </body>
 </html>
