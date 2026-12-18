@@ -1,5 +1,5 @@
 {
-  "revision": 1,
+  "revision": 2,
   "title": "Wade Roadmap",
   "updated": "December 2026",
   "items": [
@@ -114,6 +114,13 @@
       "timeline": "Before Early Access",
       "category": "improvements early-access",
       "description": "Interactive tutorials teaching basic and advanced fly fishing techniques for newcomers and experienced anglers alike."
+    },
+    {
+      "title": "Human Voice for Tutorials",
+      "status": "in-progress",
+      "timeline": "During Early Access",
+      "category": "improvements during-ea",
+      "description": "The tutorial guide gets a real human voice, recorded by a person instead of the current AI voice."
     },
     {
       "title": "Improved Hands",
